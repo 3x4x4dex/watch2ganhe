@@ -1,0 +1,8 @@
+{
+  "name": "watch2ganhe Streaming",
+  "description": "Uma plataforma de streaming descentralizada com sistema de recompensas 3x4x4 e saques Web3, onde você assiste e ganha.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
